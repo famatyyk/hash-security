@@ -1,0 +1,17 @@
+TargetPath,SHA256,SizeBytes,Category
+README.md,,0,security_module
+AUDIT_REPORT.md,,0,security_module
+ci_check.ps1,,0,security_module
+INTEGRATION.md,,0,security_module
+patches/APPLY.md,,0,security_module
+patches/01_protocolgame_itemhandling.cpp,,0,security_module
+patches/02_ioplayer_stash_transactions.cpp,,0,security_module
+patches/03_container_safety.cpp,,0,security_module
+patches/04_luascript_count_clamp.cpp,,0,security_module
+patches/05_scheduler_weakplayer.cpp,,0,security_module
+tests/test_audit_contracts.ps1,,0,security_module
+detect/backdoor_signatures.md,,0,security_module
+required_files.json,,0,security_module
+verify.ps1,,0,security_module
+gen_inventory.ps1,,0,security_module
+99_META/inventory/binary_inventory.csv,,0,security_module

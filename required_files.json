@@ -1,0 +1,22 @@
+{
+  "Module": "Hash.Security",
+  "Purpose": "Drift/inventory gate for the defensive audit module. Replaces Hash.Integrity's bot-centric inventory when this gate is run against the Hash.Security tree.",
+  "Files": [
+    { "RelativePath": "README.md", "Label": "Hash.Security readme" },
+    { "RelativePath": "AUDIT_REPORT.md", "Label": "Full audit report" },
+    { "RelativePath": "ci_check.ps1", "Label": "CI gate" },
+    { "RelativePath": "INTEGRATION.md", "Label": "Integrity integration note" },
+    { "RelativePath": "patches/APPLY.md", "Label": "Patch apply guide" },
+    { "RelativePath": "patches/01_protocolgame_itemhandling.cpp", "Label": "Patch 01 item handling" },
+    { "RelativePath": "patches/02_ioplayer_stash_transactions.cpp", "Label": "Patch 02 SQL transactions" },
+    { "RelativePath": "patches/03_container_safety.cpp", "Label": "Patch 03 container safety" },
+    { "RelativePath": "patches/04_luascript_count_clamp.cpp", "Label": "Patch 04 Lua clamp" },
+    { "RelativePath": "patches/05_scheduler_weakplayer.cpp", "Label": "Patch 05 scheduler guard" },
+    { "RelativePath": "tests/test_audit_contracts.ps1", "Label": "Contract harness" },
+    { "RelativePath": "detect/backdoor_signatures.md", "Label": "Backdoor signatures" },
+    { "RelativePath": "required_files.json", "Label": "Inventory config" },
+    { "RelativePath": "verify.ps1", "Label": "E2E verify wrapper" },
+    { "RelativePath": "gen_inventory.ps1", "Label": "Inventory generator" },
+    { "RelativePath": "99_META/inventory/binary_inventory.csv", "Label": "Module file inventory" }
+  ]
+}
